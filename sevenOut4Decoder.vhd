@@ -201,9 +201,9 @@ BEGIN
                     A10    WHEN "1010",
                     B11    WHEN "1011",
                     C12    WHEN "1100",
-                    NOT D13    WHEN "1101",
-                    NOT E14    WHEN "1110",
-                    NOT F15    WHEN "1111",
+                    D13    WHEN "0010",
+                    E14    WHEN "0001",
+                    F15    WHEN "0000",
                     OFF    WHEN OTHERS;
 
    -- Step 3: Implement here the multiplexer that will present the extended characters.
